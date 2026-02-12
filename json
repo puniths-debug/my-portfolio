@@ -1,0 +1,26 @@
+[
+  {
+    "title": "E-Commerce Dashboard",
+    "description": "A responsive admin dashboard for tracking sales and inventory metrics.",
+    "tech": ["React", "Chart.js", "Firebase"],
+    "github": "https://github.com/yourusername/project1",
+    "demo": "https://your-demo-link.com",
+    "image": "https://via.placeholder.com/400x250"
+  },
+  {
+    "title": "Task Manager API",
+    "description": "RESTful API for managing tasks with authentication and CRUD operations.",
+    "tech": ["Node.js", "Express", "MongoDB"],
+    "github": "https://github.com/yourusername/project2",
+    "demo": "https://your-demo-link.com",
+    "image": "https://via.placeholder.com/400x250"
+  },
+  {
+    "title": "Weather App",
+    "description": "Real-time weather forecasting application using the OpenWeatherMap API.",
+    "tech": ["HTML", "CSS", "JavaScript"],
+    "github": "https://github.com/yourusername/project3",
+    "demo": "https://your-demo-link.com",
+    "image": "https://via.placeholder.com/400x250"
+  }
+]
